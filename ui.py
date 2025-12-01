@@ -88,7 +88,7 @@ class MainWindow(QMainWindow):
         db_top_layout = QHBoxLayout()
         db_top_layout.addWidget(QLabel("Тип БД:"))
         self.db_type = QComboBox()
-        self.db_type.addItems(['SQLite', 'PostgreSQL', 'MySQL', 'Жора гей'])
+        self.db_type.addItems(['SQLite', 'PostgreSQL', 'MySQL'])
         self.db_type.currentTextChanged.connect(self.on_db_type_changed)
         db_top_layout.addWidget(self.db_type)
         
@@ -396,4 +396,5 @@ class MainWindow(QMainWindow):
     
     def log(self, message):
         """Добавляет сообщение в лог"""
+
         self.log_text.append(f"{message}")
